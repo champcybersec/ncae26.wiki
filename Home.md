@@ -14,8 +14,6 @@
 
 [[Service Checks - Configs]]
 
-[[Timer Checks]]
-
 [[Cron Audit]]
 
 [[AD Management / Audit]]
