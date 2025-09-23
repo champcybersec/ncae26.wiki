@@ -4,19 +4,35 @@
 
 ## Documentation 
 
+[[First Things First!]]
+
 [[Firewall]]
+
 [[Password Change]]
+
 [[User Management / enumeration]]
+
 [[Service Checks - Configs]]
+
 [[Timer Checks]]
+
 [[Cron Audit]]
+
 [[AD Management / Audit]]
+
 [[Privilege Audit]]
+
 [[All running Ports]]
+
 [[Log Audit (auditd)]]
+
 [[Sessions Check]]
+
 [[Autorun Files Check]]
+
 [[DB Permissions]]
+
 [[Group Permissions]]
+
 [[Hidden Processes]]
 
