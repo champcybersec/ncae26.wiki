@@ -88,10 +88,14 @@ apt-get -y install wazuh-indexer
 
 #EDIT /ETC/WAZUH-INDEXER/OPENSEARCH.YML:
 
-    
+    NETWORK.HOST: Sets the address of this node for both HTTP and transport traffic. The node will bind to this address and use it as its publish address. Accepts an IP address or a hostname. (USE NODE ADDRESS SET IN CONFIG.YML TO CREATE SSL CERTS)
 
+    NODE.NAME: Name of the Wazuh indexer node as defined in the config.yml file. For example, node-1.
+
+    CLUSTER.INITIAL_MASTER_NODES: List of the names of the master-eligible nodes. These names are defined in the config.yml file. Uncomment the node-2 and node-3 lines, change the names, or add more lines, according to your config.yml definitions.
 
 ## Wazuh Server
 
 ## Wazuh Dashboard
 
+# IMPORTANT NOTES
